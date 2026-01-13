@@ -7,3 +7,14 @@ expo-env.d.ts
 
 # dependencies
 /node_modules
+
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+ios/build/
+web-build/
